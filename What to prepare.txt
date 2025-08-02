@@ -37,3 +37,4 @@ Process
 3. Fuel is injected into the combustion chamber, then ignition occur and power is generated
 4. Exhaust valve is opened and exhaust gas is emitted through the exhaust manifold
 
+Twirl your hands
